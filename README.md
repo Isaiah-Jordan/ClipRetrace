@@ -1,5 +1,7 @@
 # ClipRetrace
 
+**Version:** v0.1.0-beta
+
 ClipRetrace is a local clipboard history app for macOS. Copy text, pictures, or screenshots, press **Control + Command + V**, and choose a previous item to copy again. ClipRetrace runs in the menu bar and sends no telemetry.
 
 ## Install from source
@@ -58,6 +60,24 @@ Open **Settings → Privacy & Security** to choose what gets collected and who c
 Detection and image recognition can miss secrets. Pause monitoring before copying confidential data. A protected copy stays on the current Mac, where other apps can read the clipboard. Hiding an entry or clearing history leaves the system clipboard unchanged.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and privacy guidelines.
+
+## Troubleshooting
+
+### Repeated macOS Keychain prompts
+
+When using Encrypted History, macOS may ask for your Keychain password to allow ClipRetrace to access its encryption keys.
+
+If the prompt repeatedly appears:
+
+1. Verify that the request is from ClipRetrace and refers to its own encryption key.
+2. Enter your Keychain password (usually your macOS login password).
+3. Click **Always Allow** to authorize future access without repeated prompts.
+
+Selecting **Allow** grants temporary access and may cause additional prompts. Selecting **Deny** may cause ClipRetrace to switch to session-only history.
+
+Only select **Always Allow** if you trust the installed version of ClipRetrace. Application updates, rebuilding, or changes to code signing may cause macOS to request authorization again.
+
+Keychain authorization is separate from ClipRetrace's optional Touch ID and password authentication settings.
 
 ## Copyright and license
 
