@@ -1,0 +1,93 @@
+# macOS, editor state and local tooling
+.DS_Store
+._*
+.idea/
+*.iml
+*.swp
+*~
+.codex/
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# Build output, cached dependencies and packaged apps
+/out/
+/build/
+/dist/
+/lib/
+*.jar
+*.class
+*.jar.part
+*.dylib
+*.dSYM/
+*.app/
+*.dmg
+*.pkg
+
+# Clipboard databases, journals, migration files and local exports
+*.db
+*.db-*
+*.db.*
+*.sqlite
+*.sqlite-*
+*.sqlite.*
+*.sqlite3
+*.sqlite3-*
+*.sqlite3.*
+.sealed-*
+*.dump.sql
+*.lock
+clipboard-history*
+clipboard_history*
+history.json
+history.txt
+history.csv
+history.sql
+ClipRetrace.plist
+app.clipretrace.ClipRetrace.plist
+**/Application Support/ClipRetrace/
+backups/
+exports/
+screenshots/
+Screenshot *
+Screen Shot *
+*.bak
+
+# Diagnostics can include clipboard data, paths or process memory
+*.log
+*.log.*
+*.hprof
+*.jfr
+*.ips
+*.crash
+hs_err_pid*
+logs/
+
+# Local configuration, credentials, private keys and signing material
+.env
+.env.*
+.envrc
+*.local
+*.local.*
+.aws/
+.ssh/
+.netrc
+.npmrc
+secrets/
+secrets.*
+credentials/
+credentials.*
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.keychain
+*.keychain-db
+*.mobileprovision
+*.provisionprofile
